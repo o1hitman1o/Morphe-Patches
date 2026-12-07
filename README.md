@@ -47,7 +47,7 @@ and limitations.
 ## Patches
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.1.0](https://github.com/o1hitman1o/Morphe-Patches/releases/tag/v1.1.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;1 patches total
+> **[v1.1.1-dev.1](https://github.com/o1hitman1o/Morphe-Patches/releases/tag/v1.1.1-dev.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;1 patches total
 <details open>
 <summary>📦 YouTube&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
@@ -56,7 +56,7 @@ and limitations.
 
 **🎯 Supported versions:**
 
-| 🧪&nbsp;21.45.82 (latest) | 🧪&nbsp;21.44.528 |
+| 🧪&nbsp;21.45.82 | 🧪&nbsp;21.44.528 |
 | :---: | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |

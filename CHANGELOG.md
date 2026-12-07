@@ -1,3 +1,9 @@
+## [1.1.1-dev.1](https://github.com/o1hitman1o/Morphe-Patches/compare/v1.1.0...v1.1.1-dev.1) (2026-12-07)
+
+### 🐛 Bug Fixes
+
+* restore Morphe Video settings integration ([ecad96a](https://github.com/o1hitman1o/Morphe-Patches/commit/ecad96ac74b456934207e35621e5fefe036c61d8))
+
 ## [1.1.0](https://github.com/o1hitman1o/Morphe-Patches/compare/v1.0.2...v1.1.0) (2026-11-15)
 
 ### ✨ New Features

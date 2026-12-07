@@ -1,3 +1,9 @@
+## [1.1.3](https://github.com/o1hitman1o/Morphe-Patches/compare/v1.1.2...v1.1.3) (2026-12-07)
+
+### 🚀 Updated App Support
+
+* list only latest tested YouTube version ([30ce190](https://github.com/o1hitman1o/Morphe-Patches/commit/30ce190a6f82940f5bd4def5669f57f0056f325c))
+
 ## [1.1.2](https://github.com/o1hitman1o/Morphe-Patches/compare/v1.1.1...v1.1.2) (2026-12-07)
 
 ### 🚀 Updated App Support

@@ -3,6 +3,27 @@ name: Release
 on:
   workflow_dispatch:
   push:
+    branches: [main, dev]
+    paths:
+      - 'patches/**'
+      - 'extensions/**'
+      - 'build-logic/**'
+      - 'gradle/**'
+      - '**/*.gradle.kts'
+      - '**/*.gradle'
+      - 'gradle.properties'
+      - 'gradlew*'
+      - 'package.json'
+      - 'package-lock.json'
+      - '.releaserc*'
+      - '.github/scripts/**'
+      - '.github/workflows/release.yml'
+      - 'tests/**'
+      - 'morphe-signing.pub'
+
+concurrency:
+  group: morphe-patches-release
+  cancel-in-progress: false
 
 jobs:
   release:
@@ -38,8 +59,9 @@ jobs:
         run: python3 tests/verify_runtime.py
 
       # Semantic release runs its own Gradle build command.
-      # Only dev and main branch will generate a release as specified by .releaserc
+      # Only main publishes releases; dev builds test bundles without release metadata commits.
       - name: Release
+        if: github.ref == 'refs/heads/main'
         uses: cycjimmy/semantic-release-action@v8
         id: release
         env:
@@ -54,7 +76,7 @@ jobs:
           subject-path: patches/build/libs/patches-*.mpp
 
       # Always verify compilation when semantic-release did not publish a release.
-      # This covers non-main/dev branches, chore commits, docs commits, etc.
+      # This covers dev, other branches, chore commits, docs commits, etc.
       - name: Verify project compiles
         if: steps.release.outputs.new_release_published != 'true'
         env:

@@ -31,7 +31,7 @@ private val audioInterruptPreferencesPatch = resourcePatch {
     execute {
         val declaration = this[ADD_ON_PREFERENCES]
         if (!declaration.exists()) {
-            declaration.writeText("<morphe-add-on-preferences/>")
+            declaration.writeText("<morphe-add-on-preferences xmlns:android=\"$ANDROID_NAMESPACE\"/>")
         }
         document(ADD_ON_PREFERENCES).use { document ->
             val root = document.documentElement
@@ -39,7 +39,8 @@ private val audioInterruptPreferencesPatch = resourcePatch {
                 throw PatchException("Invalid Morphe add-on preference declaration")
             }
             val screen = document.createElement("screen").apply {
-                setAttribute("key", "morphe_settings_screen_12_video_sort_by_key")
+                // Unsuffixed legacy key resolves on older and renamed Video screens.
+                setAttribute("key", "morphe_settings_screen_12_video")
             }
             val preference = document.createElement(PREFERENCE_CLASS).apply {
                 setAttributeNS(ANDROID_NAMESPACE, "android:key", "morphe_pause_on_audio_interrupt")

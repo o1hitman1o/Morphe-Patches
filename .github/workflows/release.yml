@@ -3,6 +3,23 @@ name: Release
 on:
   workflow_dispatch:
   push:
+    branches: [main, dev]
+    paths:
+      - 'patches/**'
+      - 'extensions/**'
+      - 'build-logic/**'
+      - 'gradle/**'
+      - '**/*.gradle.kts'
+      - '**/*.gradle'
+      - 'gradle.properties'
+      - 'gradlew*'
+      - 'package.json'
+      - 'package-lock.json'
+      - '.releaserc*'
+      - '.github/scripts/**'
+      - '.github/workflows/release.yml'
+      - 'tests/**'
+      - 'morphe-signing.pub'
 
 concurrency:
   group: morphe-patches-release

@@ -1,3 +1,9 @@
+## [1.1.2](https://github.com/o1hitman1o/Morphe-Patches/compare/v1.1.1...v1.1.2) (2026-12-07)
+
+### 🚀 Updated App Support
+
+* add YouTube 21.49.124 compatibility ([bf72849](https://github.com/o1hitman1o/Morphe-Patches/commit/bf72849eccb4b464daf4b74d5ee31528ad249ddb))
+
 ## [1.1.1](https://github.com/o1hitman1o/Morphe-Patches/compare/v1.1.0...v1.1.1) (2026-12-07)
 
 ### 🐛 Bug Fixes
